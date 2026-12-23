@@ -1,0 +1,46 @@
+[
+    // szzp  慢
+    ["md","left",190],
+    ["kd","shift",50],
+    ["ku","shift",1094],
+    ["mu","left",590],
+    // 展开自: 宏/火，组件/火-sz.json
+    // @action ["wait",40]
+    ["wait",30],
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",90],
+    ["mu","left",50],
+    // @action ["mu","left",25]
+    // 组件结尾
+    // 展开自: 宏/火，组件/火-(z)ez.json
+    ["wait",110],
+    ["md","left",180],
+    ["kd","e",380],
+    ["ku","e",180],
+    ["mu","left",80],
+    // sz
+    ["wait",30],
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",100],
+    ["mu","left",70],
+    // szzp
+    ["md","left",190],
+    ["kd","shift",50],
+    ["ku","shift",1115],
+    ["mu","left",600],
+    // sz
+    ["wait",30],
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",80],
+    ["mu","left",70],
+    // sz
+    ["wait",30],
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",80],
+    ["mu","left",100]
+    // @action ["wait",141]
+]

@@ -1,0 +1,197 @@
+[
+    ["import","宏/危战/老头/爷茜开局.json"],
+    // 1QQQQQQQQQQQQQQQQQQQQQQQQ
+    ["md","left",360],
+    ["mu","left",50],
+    // qzp连段时这项改成1100
+    // szZ
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",100],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",525],
+    // szzp
+    ["md","left",190],
+    ["kd","shift",50],
+    ["ku","shift",1040],
+    ["mu","left",540],
+    // （p）szZ
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",100],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",525],
+    // @action ["import","宏/危战/老头/1轮快.json"]
+    ["import","宏/危战/老头/1轮慢.json"],
+    // 1111111111111111111111111111111111111111
+    ["wait",180],
+    ["kd","3",30],
+    ["ku","3",120],
+    ["loop",58,[
+        ["md","left",10],
+        ["mu","left",20]
+    ]],
+    ["kd","e",20],
+    ["ku","e",410],
+    ["kd","2",140],
+    ["ku","2",60],
+    ["loop",84,[
+        ["kd","e",5],
+        ["ku","e",10]
+    ]],
+    ["kd","4",100],
+    ["ku","4",140],
+    ["md","left",10],
+    ["mu","left",330],
+    ["kd","e",20],
+    ["ku","e",220],
+    ["kd","shift",50],
+    ["ku","shift",290],
+    ["kd","1",30],
+    ["ku","1",220],
+    ["kd","q",10],
+    ["ku","q",1740],
+    // 2QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ
+    ["md","left",360],
+    ["mu","left",50],
+    // szZ
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",100],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",526],
+    // szzp
+    ["md","left",190],
+    ["kd","shift",50],
+    ["ku","shift",1040],
+    ["mu","left",560],
+    // （p）szZ
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",100],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",594],
+    // szzp
+    ["md","left",190],
+    ["kd","shift",50],
+    ["ku","shift",1120],
+    ["mu","left",610],
+    // 展开自: 宏/火，组件/火-sz.json
+    // @action ["wait",40]
+    ["wait",30],
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",100],
+    ["mu","left",50],
+    // @action ["mu","left",25]
+    // 组件结尾
+    // 展开自: 宏/火，组件/火-(z)ez.json
+    ["wait",40],
+    ["md","left",230],
+    ["kd","e",420],
+    ["ku","e",220],
+    ["mu","left",40],
+    // 组件结尾
+    // 展开自: 宏/火，组件/火-szz.json
+    ["wait",40],
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",100],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",611],
+    // @action ["mu","left",465]
+    // 组件结尾
+    // 展开自: 宏/火，组件/火-sz.json
+    // @action ["wait",40]
+    ["wait",30],
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",160],
+    ["mu","left",40],
+    // @action ["mu","left",25]
+    // 组件结尾
+    // 展开自: 宏/火，组件/火-sz.json
+    // @action ["wait",40]
+    ["wait",30],
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",1240],
+    ["mu","left",10],
+    // @action ["mu","left",25]
+    // 2222222222222222222222222222222222222222222
+    ["kd","3",30],
+    ["ku","3",130],
+    ["loop",56,[
+        ["md","left",10],
+        ["mu","left",20]
+    ]],
+    ["kd","e",20],
+    ["ku","e",425],
+    ["kd","2",140],
+    ["ku","2",60],
+    ["loop",85,[
+        ["kd","e",5],
+        ["ku","e",10]
+    ]],
+    ["kd","4",100],
+    ["ku","4",120],
+    ["md","left",10],
+    ["mu","left",330],
+    ["kd","e",20],
+    ["ku","e",220],
+    ["kd","shift",50],
+    ["ku","shift",290],
+    ["kd","1",30],
+    ["ku","1",320],
+    ["kd","q",10],
+    ["ku","q",1720],
+    // 3QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ
+    ["md","left",360],
+    ["mu","left",50],
+    // szZ
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",100],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",531],
+    // 展开自: 宏/火，组件/火-szz.json
+    // @action ["wait",10]
+    // @action ["md","left",190]
+    // @action ["kd","shift",50]
+    // @action ["ku","shift",100]
+    // @action ["mu","left",50]
+    // @action ["md","left",50]
+    // @action ["mu","left",50]
+    // @action ["md","left",50]
+    // @action ["mu","left",520]
+    // @action ["mu","left",465]
+    ["import","宏/火，组件/火-szzp.json"],
+    // 组件结尾
+    // 展开自: 宏/火，组件/火-sz.json
+    // @action ["wait",10]
+    // @action ["md","left",190]
+    // @action ["kd","shift",60]
+    // @action ["ku","shift",70]
+    // @action ["mu","left",70]
+    // 组件结尾
+    ["import","宏/火，组件/火-szz.json"],
+    ["import","宏/火，组件/火-szzp.json"]
+]

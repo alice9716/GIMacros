@@ -1,0 +1,13 @@
+[
+    // @action ["import","宏/丝384 rtss组件/ezs.json"]
+    ["import","宏/丝384 rtss组件/qezs.json"],
+    ["import","宏/丝384 rtss组件/2as2as3aw.json"],
+    ["import","宏/丝384 rtss组件/2as2as3aw.json"],
+    ["import","宏/丝384 rtss组件/2as2as2az.json"],
+    ["wait","12f"],
+    ["import","宏/丝384 rtss组件/2as.json"],
+    ["import","宏/丝384 rtss组件/3as.json"],
+    ["import","宏/丝384 rtss组件/2azs.json"],
+    ["import","宏/丝384 rtss组件/2as.json"],
+    ["import","宏/丝384 rtss组件/3az.json"]
+]

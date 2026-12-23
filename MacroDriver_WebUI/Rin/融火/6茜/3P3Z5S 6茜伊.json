@@ -1,0 +1,83 @@
+[
+    ["kd","e",40],
+    ["md","left",10],
+    ["ku","e",500],
+    ["mu","left",70],
+    // Qz
+    ["kd","q",50],
+    ["ku","q",1700],
+    ["md","left",340],
+    ["mu","left",105],
+    // sZ
+    // @action ["wait",40]
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",50],
+    ["mu","left",50],
+    // hzzP
+    ["md","left",242.7],
+    ["kd","shift",4],
+    ["ku","shift",1050],
+    ["mu","left",475],
+    // szP
+    ["wait",50],
+    ["md","left",210],
+    ["kd","shift",50],
+    ["ku","shift",50],
+    ["mu","left",1036],
+    // szP
+    ["wait",30],
+    ["md","left",210],
+    ["kd","shift",50],
+    ["ku","shift",50],
+    ["mu","left",1020],
+    // 展开自: 宏/火，组件/火-szz.json
+    ["wait",40],
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",100],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",490],
+    // @action ["mu","left",465]
+    // 组件结尾
+    ["import","宏/火，组件/火-sz.json"],
+    ["wait",15],
+    // hzzp
+    ["md","left",242.5],
+    ["kd","shift",4],
+    ["ku","shift",1045],
+    ["mu","left",480],
+    ["wait",30],
+    ["import","宏/火，组件/火-sz.json"],
+    ["import","宏/火，组件/火-szz.json"],
+    // 展开自: 宏/火，组件/火-(z)ez.json
+    ["wait",60],
+    ["md","left",200],
+    ["kd","e",420],
+    ["ku","e",60],
+    ["mu","left",50],
+    // 组件结尾
+    // @action ["import","宏/火，组件/火-szz.json"]
+    // 展开自: 宏/火，组件/火-sz.json
+    ["wait",30],
+    // @action ["wait",30]
+    ["md","left",210],
+    ["kd","shift",50],
+    ["ku","shift",50],
+    ["mu","left",40],
+    // @action ["mu","left",25]
+    // 组件结尾
+    // 展开自: 宏/火，组件/火-sz.json
+    ["wait",30],
+    // @action ["wait",30]
+    ["md","left",210],
+    ["kd","shift",50],
+    ["ku","shift",50],
+    ["mu","left",40],
+    // @action ["mu","left",25]
+    // 组件结尾
+    ["wait",180]
+]

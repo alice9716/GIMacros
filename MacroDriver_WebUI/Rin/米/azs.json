@@ -1,0 +1,30 @@
+[
+    ["md","left",20],
+    ["md","left",2251],
+    ["mu","left",20],
+    ["loop",90,[
+        ["kd","q",5],
+        ["md","right",5],
+        ["mu","right",5],
+        ["ku","q",5]
+    ]],
+    // @action ["wait",300]
+    ["md","left",10],
+    ["mu","left",85],
+    ["md","left",160],
+    ["mu","left",20],
+    ["md","right",30],
+    ["mu","right",100],
+    // 1
+    ["wait",40],
+    ["md","left",10],
+    ["mu","left",85],
+    ["md","left",160],
+    ["mu","left",20],
+    ["md","right",30],
+    ["mu","right",100],
+    ["md","left",2100],
+    ["mu","left",20]
+    // @action ["md","right",30]
+    // @action ["mu","right",100]
+]

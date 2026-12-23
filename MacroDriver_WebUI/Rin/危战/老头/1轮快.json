@@ -1,0 +1,51 @@
+[
+    // 展开自: 宏/火，组件/火-szzp.json
+    ["wait",50],
+    ["md","left",190],
+    ["kd","shift",50],
+    ["ku","shift",1050],
+    ["mu","left",500],
+    // 组件结尾
+    // 展开自: 宏/火，组件/火-sz.json
+    // @action ["wait",40]
+    ["wait",10],
+    ["md","left",210],
+    ["kd","shift",50],
+    ["ku","shift",50],
+    ["mu","left",40],
+    // @action ["mu","left",25]
+    // 组件结尾
+    // 展开自: 宏/火，组件/火-(z)ez.json
+    ["wait",120],
+    ["md","left",200],
+    ["kd","e",420],
+    ["ku","e",60],
+    ["mu","left",60],
+    // 组件结尾
+    // 展开自: 宏/火，组件/火-sz.json
+    // @action ["wait",40]
+    ["wait",10],
+    ["md","left",210],
+    ["kd","shift",50],
+    ["ku","shift",50],
+    ["mu","left",40],
+    // @action ["mu","left",25]
+    // 组件结尾
+    // 展开自: 宏/火，组件/火-szzp.json
+    ["wait",40],
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",1035],
+    ["mu","left",500],
+    // 组件结尾
+    // 展开自: 宏/火，组件/火-sz.json
+    // @action ["wait",40]
+    ["wait",10],
+    ["md","left",211],
+    ["kd","shift",50],
+    ["ku","shift",50],
+    ["mu","left",40],
+    // @action ["mu","left",25]
+    // 组件结尾
+    ["import","宏/火，组件/火-szz.json"]
+]

@@ -1,0 +1,99 @@
+[
+    ["kd","3",100],
+    ["ku","3",100],
+    ["kd","e",100],
+    ["ku","e",300],
+    ["md","left",50],
+    ["mu","left",450],
+    ["kd","q",63.071],
+    ["ku","q",620.319],
+    ["kd","2",100],
+    ["ku","2",100],
+    ["kd","q",143.366],
+    ["ku","q",1743.74],
+    ["md","left",58.234],
+    ["mu","left",237.168],
+    ["kd","4",90],
+    ["ku","4",120],
+    // 砂糖
+    ["kd","s",0],
+    ["kd","e",45],
+    ["ku","e",170],
+    ["kd","shift",36],
+    ["ku","shift",220],
+    ["ku","s",0],
+    ["md","left",20],
+    ["mu","left",350],
+    ["md","left",300],
+    ["mu","left",453],
+    ["kd","2",100],
+    ["ku","2",80],
+    ["md","left",34],
+    ["mu","left",37],
+    ["md","left",38],
+    ["mu","left",230],
+    ["md","left",34],
+    ["mu","left",300],
+    ["kd","e",80],
+    ["ku","e",65],
+    ["kd","e",95],
+    ["ku","e",300],
+    ["md","left",34],
+    ["mu","left",37],
+    // @action ["loop",40,[["md","left",5],["mu","left",5]]]
+    ["kd","1",50],
+    ["ku","1",150],
+    ["kd","q",50],
+    ["ku","q",1620],
+    ["md","left",320],
+    ["mu","left",20],
+    ["import","宏/火，组件/火-szz.json"],
+    ["import","宏/火，组件/火-szz.json"],
+    // 展开自: 宏/火，组件/火-szp.json
+    ["wait",40],
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",50],
+    ["mu","left",1050],
+    // 组件结尾
+    ["import","宏/火，组件/火-szz.json"],
+    ["import","宏/火，组件/火-szp.json"],
+    ["import","宏/火，组件/火-szz.json"],
+    ["import","宏/火，组件/火-szz.json"],
+    ["import","宏/火，组件/火-sz.json"],
+    ["import","宏/火，组件/火-szzp.json"],
+    ["import","宏/火，组件/火-sz.json"],
+    ["import","宏/火，组件/火-szz.json"],
+    ["import","宏/火，组件/火-(z)ez.json"],
+    // @action ["import","宏/火，组件/火-szz.json"]
+    ["import","宏/火，组件/火-sz.json"],
+    ["import","宏/火，组件/火-sz.json"],
+    // @action ["mu","left",69.263]
+    // @action ["md","left",203.133]
+    // @action ["md","right",91.227]
+    // @action ["mu","left",0.525]
+    // @action ["mu","right",120]
+    // @action ["md","left",60]
+    // @action ["mu","left",60]
+    // @action ["md","left",60]
+    // @action ["mu","left",60]
+    // @action ["md","left",85]
+    // @action ["mu","left",330]
+    // @action ["md","left",210]
+    // @action ["md","right",35]
+    // @action ["mu","right",40]
+    // @action ["mu","left",40.175]
+    // @action ["md","left",180.257]
+    // @action ["md","right",105.215]
+    // @action ["mu","right",996.098]
+    // @action ["mu","left",595.205]
+    // @action ["import","宏/火，组件/火-szz.json"]
+    // @action ["import","宏/火，组件/火-sz.json"]
+    // @action ["import","宏/火，组件/火-szzp.json"]
+    // @action ["import","宏/火，组件/火-sz.json"]
+    // @action ["import","宏/火，组件/火-(z)ez.json"]
+    // @action ["import","宏/火，组件/火-sz.json"]
+    // @action ["import","宏/火，组件/火-sz.json"]
+    ["wait",230],
+    ["import","宏/魔导火 Rin/预设宏/魔导火-大轮 空格.json"]
+]

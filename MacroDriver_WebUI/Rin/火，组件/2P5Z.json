@@ -1,0 +1,47 @@
+[
+    // QZ
+    // @action ["kd","q",50]
+    // @action ["ku","q",1675]
+    // 若q连段作为开头则为1675.
+    ["md","left",360],
+    ["mu","left",50],
+    // qzp连段时这项改成1100
+    // szZ
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",100],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",525],
+    // szzp
+    ["md","left",190],
+    ["kd","shift",50],
+    ["ku","shift",1040],
+    ["mu","left",540],
+    // （p）szZ
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",100],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",525],
+    // szzp
+    ["md","left",190],
+    ["kd","shift",50],
+    ["ku","shift",1050],
+    ["mu","left",540]
+    // sz
+    // @action ["md","left",200]
+    // @action ["kd","shift",50]
+    // @action ["ku","shift",50]
+    // @action ["mu","left",80]
+    // szzP
+    // @action ["md","left",200]
+    // @action ["kd","shift",50]
+    // @action ["ku","shift",1050]
+    // @action ["mu","left",540]
+]

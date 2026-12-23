@@ -1,0 +1,40 @@
+[
+    // QZ
+    // @action ["kd","q",50]
+    // @action ["ku","q",1675]
+    // 若q连段作为开头则为1675.
+    ["md","left",360],
+    ["mu","left",50],
+    // qzp连段时这项改成1100
+    // szZ
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",100],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",526],
+    // 展开自: 宏/火，组件/火-szz.json
+    ["wait",10],
+    ["md","left",190],
+    ["kd","shift",50],
+    ["ku","shift",100],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",50],
+    ["md","left",50],
+    ["mu","left",505],
+    // @action ["mu","left",465]
+    // 组件结尾
+    // 展开自: 宏/火，组件/火-sz.json
+    // @action ["wait",40]
+    ["wait",10],
+    ["md","left",190],
+    ["kd","shift",50],
+    ["ku","shift",50],
+    ["mu","left",40],
+    // @action ["mu","left",25]
+    // 组件结尾
+    ["import","宏/火，组件/火-szz.json"]
+]

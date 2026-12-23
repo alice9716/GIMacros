@@ -1,0 +1,156 @@
+[
+    // ["kd","w",50],
+    // ["md","right",59],
+    // ["ku","w",50],
+    // ["mu","right",200],
+    // @action ["kd","f2",10]
+    // @action ["ku","f2",10]
+    ["kd","w",10],
+    // ["md","right",50],
+    ["kd","e",0],
+    // ["mu","right",50],
+    ["wait",650],
+    ["ku","e",25],
+    // @action ["md","right",10]
+    // @action ["mu","right",150]
+    ["loop",10,[
+        ["kd","2",5],
+        ["ku","2",5]
+    ]],
+    ["wait",100],
+    ["ku","w",10],
+    ["kd","e",50],
+    ["ku","e",600],
+    ["loop",19,[
+        ["md","right",10],
+        ["mu","right",10]
+    ]],
+    ["kd","3",50],
+    ["ku","3",200],
+    ["wait",1000],
+    ["kd","4",88],
+    ["ku","4",250],
+    ["kd","e",20],
+    ["ku","e",1190],
+    ["kd","3",50],
+    ["ku","3",200],
+    ["kd","e",60],
+    ["ku","e",100],
+    ["kd","shift",30],
+    ["ku","shift",400],
+    ["kd","e",50],
+    ["ku","e",200],
+    ["kd","shift",57],
+    ["ku","shift",1550],
+    ["kd","3",50],
+    ["ku","3",1150],
+    ["kd","4",87],
+    ["ku","4",1000],
+    ["wait",1950],
+    ["wait",775],
+    ["md","left",10],
+    ["mu","left",10],
+    // @action ["wait",100]
+    ["loop",8,[
+        ["wait",10],
+        ["wait",10]
+    ]],
+    ["loop",27,[
+        ["kd","1",10],
+        ["ku","1",10]
+    ]],
+    // @action ["wait",50]
+    ["kd","1",68],
+    ["ku","1",300],
+    ["wait",200],
+    // 展开自: 宏/火，组件/火-ez.json
+    ["kd","e",50],
+    ["md","left",10],
+    ["ku","e",270],
+    ["mu","left",70],
+    // 组件结尾
+    // 展开自: 宏/火，组件/火-sz.json
+    ["import","宏/火，组件/火-szz.json"],
+    ["import","宏/火，组件/火-(z)ez.json"],
+    ["import","宏/火，组件/火-sz.json"],
+    ["import","宏/火，组件/火-sz.json"],
+    ["wait",175],
+    ["kd","f6",10],
+    ["ku","f6",10],
+    ["kd","2",81],
+    ["ku","2",190],
+    ["kd","e",85],
+    ["ku","e",675],
+    ["kd","q",397],
+    ["ku","q",1500],
+    // @action ["ku","q",1353]
+    ["loop",21,[
+        ["kd","4",5],
+        ["ku","4",5]
+    ]],
+    ["loop",80,[
+        ["kd","e",5],
+        ["ku","e",5]
+    ]],
+    ["kd","3",60],
+    ["ku","3",150],
+    ["kd","w",10],
+    ["kd","e",97],
+    ["ku","e",130],
+    ["kd","shift",40],
+    ["ku","shift",31],
+    ["ku","w",200],
+    ["loop",25,[
+        ["kd","q",10],
+        ["ku","q",10]
+    ]],
+    ["kd","alt_l",342],
+    ["kd","1",127],
+    ["ku","1",91],
+    ["ku","alt_l",1550],
+    // 展开自: 宏/融火/3P4Z.json
+    // 展开自: 宏/火，组件/火-QZ.json
+    ["md","left",340],
+    ["mu","left",10],
+    // 组件结尾
+    ["import","宏/火，组件/火-szp.json"],
+    ["import","宏/火，组件/火-szzp.json"],
+    ["import","宏/火，组件/火-szz.json"],
+    // 展开自: 宏/火，组件/火-szzp.json
+    ["kd","f6",10],
+    ["ku","f6",10],
+    ["wait",20],
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",1050],
+    ["mu","left",580],
+    // 组件结尾
+    ["import","宏/火，组件/火-szp.json"],
+    // 展开自: 宏/火，组件/火-szp.json
+    ["wait",40],
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",550],
+    ["mu","left",815],
+    ["loop",20,[
+        ["kd","e",5],
+        ["ku","e",5]
+    ]],
+    ["md","left",340],
+    ["mu","left",20],
+    ["import","宏/火，组件/火-sz.json"],
+    // @action ["import","宏/火，组件/火-szz.json"]
+    // 组件结尾
+    // @action ["import","宏/火，组件/火-szp.json"]
+    // @action ["import","宏/火，组件/火-sz.json"]
+    // @action ["import","宏/火，组件/火-(z)ez.json"]
+    // @action ["import","宏/火，组件/火-sz.json"]
+    ["import","宏/火，组件/火-szzp.json"]
+    // @action ["import","宏/火，组件/火-sz.json"]
+    // @action ["import","宏/火，组件/火-szz.json"]
+    // 组件结尾
+    // @action ["import","宏/火，组件/火-sz.json"]
+    // @action ["wait",50]
+    // @action ["import","宏/火，组件/火-(z)ez.json"]
+    // @action ["import","宏/火，组件/火-sz.json"]
+]

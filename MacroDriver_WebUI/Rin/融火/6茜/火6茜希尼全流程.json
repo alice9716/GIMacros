@@ -1,0 +1,129 @@
+[
+    ["kd","w",10],
+    ["md","right",140],
+    ["mu","right",50],
+    ["kd","e",0],
+    ["ku","e",390],
+    ["loop",10,[
+        ["kd","4",5],
+        ["ku","4",5]
+    ]],
+    ["wait",320],
+    ["ku","w",0],
+    ["kd","e",50],
+    ["ku","e",680],
+    ["kd","2",50],
+    // @action ["ku","2",170]
+    ["ku","2",235],
+    // @action ["md","left",20]
+    // @action ["mu","left",210]
+    ["kd","e",50],
+    ["ku","e",680],
+    // @action ["ku","e",810]
+    ["kd","3",50],
+    ["ku","3",120],
+    ["loop",10,[
+        ["kd","e",10],
+        ["ku","e",10]
+    ]],
+    ["loop",37,[
+        ["md","left",10],
+        ["mu","left",10]
+    ]],
+    // @action ["wait",50]
+    ["kd","1",50],
+    // @action ["ku","1",120]
+    ["ku","1",307],
+    // 展开自: 宏/Rin's Macros/3P3Z35 6茜简化.json
+    // C
+    ["kd","e",40],
+    ["md","left",10],
+    ["ku","e",500],
+    ["mu","left",70],
+    // Qz
+    ["kd","q",50],
+    ["ku","q",1720],
+    ["md","left",340],
+    ["mu","left",105],
+    // sZ
+    // @action ["wait",40]
+    ["md","left",200],
+    ["kd","shift",50],
+    ["ku","shift",50],
+    ["mu","left",50],
+    // hzzP
+    ["md","left",242.6],
+    ["kd","shift",4],
+    ["ku","shift",1050],
+    ["mu","left",475],
+    // szP
+    ["wait",50],
+    ["md","left",210],
+    ["kd","shift",50],
+    ["ku","shift",50],
+    ["mu","left",1027],
+    // szP
+    ["wait",30],
+    ["md","left",210],
+    ["kd","shift",50],
+    ["ku","shift",50],
+    ["mu","left",1023],
+    ["import","宏/火，组件/火-szz.json"],
+    ["wait",12],
+    ["import","宏/火，组件/火-sz.json"],
+    ["wait",7],
+    // hzzp
+    ["md","left",242.56],
+    ["kd","shift",4],
+    ["ku","shift",1045],
+    ["mu","left",484],
+    ["wait",30],
+    // sz
+    // @action ["wait",20]
+    // @action ["md","left",220]
+    // @action ["kd","shift",40]
+    // @action ["ku","shift",40]
+    // @action ["mu","left",25]
+    // hzzp
+    // @action ["md","left",242]
+    // @action ["kd","shift",4]
+    // @action ["ku","shift",1035]
+    // @action ["mu","left",455]
+    // @action ["wait",19]
+    // hcF
+    // @action ["md","left",242]
+    // @action ["kd","shift",4]
+    // @action ["ku","shift",95]
+    // @action ["mu","left",1000]
+    ["import","宏/火，组件/火-sz.json"],
+    ["import","宏/火，组件/火-szz.json"],
+    ["import","宏/火，组件/火-(z)ez.json"],
+    ["import","宏/火，组件/火-sz.json"],
+    ["import","宏/火，组件/火-sz.json"],
+    // scF
+    ["wait",330],
+    ["wait",30],
+    ["md","left",226],
+    ["kd","shift",50],
+    ["ku","shift",843],
+    ["mu","left",357],
+    ["import","宏/火，组件/火-(z)ez.json"],
+    // @action ["import","宏/火，组件/火-szz.json"]
+    ["import","宏/火，组件/火-sz.json"],
+    // @action ["import","宏/火，组件/火-sz.json"]
+    ["wait",178],
+    // 组件结尾
+    ["wait",10],
+    ["import","宏/融火/6茜/火6茜希尼373.json"],
+    ["import","宏/Rin's Macros/3P3Z35 6茜简化.json"],
+    ["import","宏/融火/6茜/火6茜希尼373.json"],
+    ["import","宏/Rin's Macros/3P3Z35 6茜简化.json"],
+    ["import","宏/融火/6茜/火6茜希尼373.json"],
+    ["import","宏/Rin's Macros/3P3Z35 6茜简化.json"],
+    ["import","宏/融火/6茜/火6茜希尼373.json"],
+    ["import","宏/Rin's Macros/3P3Z35 6茜简化.json"],
+    ["import","宏/融火/6茜/火6茜希尼373.json"],
+    ["import","宏/Rin's Macros/3P3Z35 6茜简化.json"],
+    ["import","宏/融火/6茜/火6茜希尼373.json"],
+    ["import","宏/Rin's Macros/3P3Z35 6茜 末轮.json"]
+]
