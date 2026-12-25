@@ -1,0 +1,28 @@
+[
+    ["kd", "q", 10],
+    ["ku", "q", 1670],
+    ["md", "left", 500],
+    ["mu", "left", 70],
+    ["md", "right", 50],
+    ["mu", "right", 5],
+
+    ["loop", 8, [
+        ["md", "left", 270],
+        ["mu", "left", 15],
+        ["md", "left", 10],
+        ["mu", "left", 200],
+        ["md", "left", 10],
+        ["mu", "left", 560],
+        ["md", "left", 200],
+        ["md", "right", 50],
+        ["mu", "right", 15],
+        ["mu", "left", 15],
+
+        ["md", "left", 10],
+        ["mu", "left", 200],
+        ["md", "left", 10],
+        ["mu", "left", 770],
+        ["md", "right", 50],
+        ["mu", "right", 5],
+    ]],
+]
